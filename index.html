@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>OAT1 - Desenvolvimento Front-End</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body id="atividade-oat1">
+    <header class="header-oat1">
+        <h1>OAT1 Lista de Exercícios</h1>
+    </header>
+    <main class="container-oat1">
+        <div class="cards-oat1">
+            <!-- Card Tabuada -->
+            <div class="card-oat1">
+                <h2 class="card-title">Tabuada</h2>
+                <label for="input-tabuada-num" class="label-oat1">Número</label>
+                <input id="input-tabuada-num" class="input-oat1" type="number" />
+                <div class="row-oat1-btns">
+                    <button id="btn-tabuada-gerar" class="btn-oat1">Gerar Tabuada</button>
+                    <button id="btn-tabuada-limpar" class="btn-oat1 btn-oat1-ghost">Limpar</button>
+                </div>
+                <div id="result-tabuada" class="result-oat1"></div>
+            </div>
+            <!-- Card Crescimento Populacional -->
+            <div class="card-oat1">
+                <h2 class="card-title">Crescimento Populacional</h2>
+                <label for="input-pop-ano-inicial" class="label-oat1">Ano Inicial</label>
+                <input id="input-pop-ano-inicial" class="input-oat1" type="number" />
+
+                <label for="input-pop-inicial" class="label-oat1">População</label>
+                <input id="input-pop-inicial" class="input-oat1" type="number" />
+
+                <label for="input-pop-taxa" class="label-oat1">Taxa Crescimento Populacional (%)</label>
+                <input id="input-pop-taxa" class="input-oat1" type="number" step="0.1" />
+
+                <label for="input-pop-ano-final" class="label-oat1">Ano Final</label>
+                <input id="input-pop-ano-final" class="input-oat1" type="number" />
+
+                <div class="row-oat1-btns">
+                    <button id="btn-populacao-calcular" class="btn-oat1">Calcular</button>
+                    <button id="btn-populacao-limpar" class="btn-oat1 btn-oat1-ghost">Limpar</button>
+                </div>
+                <div id="result-populacao" class="result-oat1"></div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer-oat1">
+        <span><strong>Curso:</strong> Sistemas de Informação</span>
+        <span><strong>Disciplina:</strong> Desenvolvimento Front-End</span>
+        <span><strong>Professor:</strong> Pedro Borges</span>
+        <span><strong>Aluno:</strong> Bruno Menezes de Paternostro</span>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
